@@ -16,6 +16,7 @@ Welcome to the WafflePancake-Studios wiki!
 * [django library for thumbnails (easy-thumbnails)](https://github.com/SmileyChris/easy-thumbnails)
 * [Pregenerate thumbnails with easy-thumbnail](http://easy-thumbnails.readthedocs.io/en/2.1/usage/?highlight=asynchronous)
 * [Django modal signals ala Eloquent](https://docs.djangoproject.com/en/1.10/topics/signals/)
+* [Django rq and worker](https://github.com/ui/django-rq)
 
 ## Other
 
